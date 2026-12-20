@@ -22,7 +22,7 @@
   "dependencies": {
     "@hono/swagger-ui": "^0.6.3",
     "@prisma/client": "^7.10.1",
-    "hono": "^5.0.1",
+    "hono": "^5.0.3",
     "lodash": "^4.18.1",
     "rabbitmq-client": "^5.2.0"
   },
@@ -34,8 +34,8 @@
     "@types/swagger-ui-dist": "^3.30.6",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "mermaid": "^12.4.1",
-    "prettier": "^3.10.2",
+    "mermaid": "^13.0.0",
+    "prettier": "^3.10.3",
     "prettier-plugin-embed": "^0.8.2",
     "prettier-plugin-nginx": "^2.0.0",
     "prettier-plugin-prisma": "^5.0.0",
@@ -43,10 +43,10 @@
     "prisma": "^7.10.1",
     "tsconfig-paths": "^4.2.0",
     "typedoc": "^0.28.20",
-    "typedoc-plugin-dt-links": "^2.0.84",
+    "typedoc-plugin-dt-links": "^2.0.85",
     "typedoc-plugin-markdown": "^4.14.1",
     "typedoc-plugin-mdn-links": "^5.1.1",
     "typedoc-plugin-mermaid": "^1.12.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
