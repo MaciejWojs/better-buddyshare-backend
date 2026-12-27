@@ -11,7 +11,7 @@ COPY . .
 
 RUN bun build src/index.ts --compile --minify --bun --outfile deleter
 
-FROM ossrs/srs:6
+FROM ossrs/srs:v7
 
 COPY --from=builder /app/deleter /usr/local/bin/deleter
 
