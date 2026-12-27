@@ -1,4 +1,4 @@
-FROM oven/bun:1.4.5-alpine AS builder
+FROM oven/bun:1.5.0-alpine AS builder
 
 WORKDIR /queue
 
@@ -10,7 +10,7 @@ COPY . /queue
 
 RUN bun run minify
 
-FROM oven/bun:1.4.5-alpine
+FROM oven/bun:1.5.0-alpine
 
 WORKDIR /app
 
